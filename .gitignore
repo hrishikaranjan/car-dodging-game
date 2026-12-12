@@ -1,0 +1,7 @@
+*.obj
+*.exe
+*.dll
+.DS_Store
+.vs/
+.vscode/
+game
